@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:12:57.432Z",
+  "generated_at": "2026-12-06T22:22:00.461Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -302,6 +302,17 @@
       "last_pushed_at": "2026-12-06T22:12:56.903Z",
       "language": "python",
       "lines": 12
+    },
+    "math:14": {
+      "kind": "math",
+      "id": "14",
+      "title": "Orthogonality and Projections",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/14",
+      "path": "math/0014-orthogonality-and-projections",
+      "first_solved_at": "2026-12-06T22:21:59.957Z",
+      "last_pushed_at": "2026-12-06T22:21:59.957Z"
     }
   }
 }
