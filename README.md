@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**32** solved · 16 problems · 0 labs · 7 math · 9 intuition
+**33** solved · 17 problems · 0 labs · 7 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-12-05 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
 | [Calculate Image Brightness](https://www.deep-ml.com/problems/70) | easy | 2026-11-11 | [solution](problems/0070-calculate-image-brightness) |
+| [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-12-22 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Calculate Unigram Probability from Corpus](https://www.deep-ml.com/problems/129) | easy | 2026-11-11 | [solution](problems/0129-calculate-unigram-probability-from-corpus) |
 | [Create a Float Tensor from a Python List](https://www.deep-ml.com/problems/880) | easy | 2026-11-11 | [solution](problems/0880-create-a-float-tensor-from-a-python-list) |
 | [Grayscale Image Contrast Calculator](https://www.deep-ml.com/problems/82) | easy | 2026-11-21 | [solution](problems/0082-grayscale-image-contrast-calculator) |
