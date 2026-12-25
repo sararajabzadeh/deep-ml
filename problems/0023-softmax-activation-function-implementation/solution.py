@@ -1,8 +1,8 @@
 import math
-import numpy as np
 
 def softmax(scores: list[float]) -> list[float]:
-    scores = np.array(scores)
-    scores_st = scores - np.max(scores)
+    max_score = max(scores)
+    exps = [math.exp(x - max_score) for x in scores]
 
-    return np.exp(scores_st)/np.sum(np.exp(scores_st)).tolist()
+
+    return [e/sum(exps) for e in exps]
